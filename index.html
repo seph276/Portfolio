@@ -25,6 +25,7 @@
       <li><a href="#quiz">Quizzes</a></li>
       <li><a href="#activity">Activities</a></li>
       <li><a href="#exams">Exams</a></li>
+      <li><a href="#final-project">Final Project</a></li>
     </ul>
   </nav>
 
@@ -146,51 +147,44 @@
     </section>
 
     <!-- ================= ACTIVITIES ================= -->
+    <!-- To add an activity: copy a card, put the PDF in the /pdf folder,
+         then update data-pdf, data-title, the download href and the text. -->
     <section id="activity" class="section content-section alt-bg">
       <div class="section-head">
         <p class="eyebrow">Coursework</p>
         <h2>Activities</h2>
-        <p class="section-sub">Hands-on tasks and lab exercises will be added here as they're completed.</p>
+        <p class="section-sub">Click View to read and view the PDF file without downloading, or Download to save a copy.</p>
       </div>
 
       <div class="card-grid">
 
         <!-- Activity 1 -->
-        <div class="entry-card">
+        <div class="entry-card" data-pdf="pdf/TOLEDO, JOSEPH MANUEL DCIT-26 ACT1.pdf" data-title="Activity 1">
           <div class="entry-image">
-            <span class="entry-image-placeholder">+ Add photo</span>
+            <span class="pdf-thumb">PDF</span>
           </div>
           <div class="entry-body">
             <h3>Activity 1</h3>
-            <p class="entry-score">Score: <span class="value">—</span></p>
-            <p class="entry-date">Date: <span class="value">—</span></p>
-            <button type="button" class="btn btn-outline view-btn">View</button>
+            <p class="entry-date">Date: <span class="value">September 12, 2026</span></p>
+            <div class="entry-actions">
+              <button type="button" class="btn btn-outline view-btn">View</button>
+              <a class="btn btn-outline download-btn" href="pdf/TOLEDO, JOSEPH MANUEL DCIT-26 ACT1.pdf" download>Download</a>
+            </div>
           </div>
         </div>
 
         <!-- Activity 2 -->
-        <div class="entry-card">
+        <div class="entry-card" data-pdf="pdf/TOLEDO, JOSEPH MANUEL DCIT-26 ACT1.pdf" data-title="Activity 2">
           <div class="entry-image">
-            <span class="entry-image-placeholder">+ Add photo</span>
+            <span class="pdf-thumb">PDF</span>
           </div>
           <div class="entry-body">
             <h3>Activity 2</h3>
-            <p class="entry-score">Score: <span class="value">—</span></p>
-            <p class="entry-date">Date: <span class="value">—</span></p>
-            <button type="button" class="btn btn-outline view-btn">View</button>
-          </div>
-        </div>
-
-        <!-- Activity 3 -->
-        <div class="entry-card">
-          <div class="entry-image">
-            <span class="entry-image-placeholder">+ Add photo</span>
-          </div>
-          <div class="entry-body">
-            <h3>Activity 3</h3>
-            <p class="entry-score">Score: <span class="value">—</span></p>
-            <p class="entry-date">Date: <span class="value">—</span></p>
-            <button type="button" class="btn btn-outline view-btn">View</button>
+            <p class="entry-date">Date: <span class="value">September 12, 2026</span></p>
+            <div class="entry-actions">
+              <button type="button" class="btn btn-outline view-btn">View</button>
+              <a class="btn btn-outline download-btn" href="pdf/TOLEDO, JOSEPH MANUEL DCIT-26 ACT2.pdf" download>Download</a>
+            </div>
           </div>
         </div>
 
@@ -236,12 +230,105 @@
       </div>
     </section>
 
+    <!-- ================= FINAL PROJECT ================= -->
+    <section id="final-project" class="section content-section alt-bg">
+      <div class="section-head">
+        <p class="eyebrow">Capstone</p>
+        <h2>Final Project</h2>
+        <p class="section-sub">Pictures and documents of our final project.</p>
+      </div>
+
+      <h3 class="group-title">Pictures</h3>
+      <div class="card-grid">
+
+        <div class="entry-card">
+          <div class="entry-image flip-image">
+            <div class="flip-inner">
+              <img class="flip-front" src="pic/ditevalfront.jpg" alt="DIT Faculty Evaluation">
+              <img class="flip-back" src="pic/ditevalback.jpg" alt="DIT Faculty Evaluation (back)">
+            </div>
+          </div>
+          <div class="entry-body">
+            <h3>DIT Faculty Evaluation</h3>
+            <p class="entry-date">Caption: <span class="value">Evaluation to our System with other DIT Faculty Members</span></p>
+            <p class="entry-date">Date: <span class="value">December 3, 2026</span></p>
+            <div class="entry-actions">
+              <button type="button" class="btn btn-outline flip-btn">Flip</button>
+              <button type="button" class="btn btn-outline view-btn">View</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="entry-card">
+          <div class="entry-image flip-image">
+            <div class="flip-inner">
+              <img class="flip-front" src="pic/finalpresentationfront.jpg" alt="Final Project Presentation">
+              <img class="flip-back" src="pic/finalpresentationback.jpg" alt="Final Project Presentation (back)">
+            </div>
+          </div>
+          <div class="entry-body">
+            <h3>Final Project Presenation</h3>
+            <p class="entry-date">Caption: <span class="value">Final Project Presenation with Mr. Johneros Puyo</span></p>
+            <p class="entry-date">Date: <span class="value">December 9, 2026</span></p>
+            <div class="entry-actions">
+              <button type="button" class="btn btn-outline flip-btn">Flip</button>
+              <button type="button" class="btn btn-outline view-btn">View</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group-title">Documents</h3>
+      <div class="card-grid">
+
+        <div class="entry-card" data-pdf="pdf/RESTAURANT-MANAGEMENT-SYSTEM-compiled-paperworks.pdf" data-title="Project Paperworks">
+          <div class="entry-image">
+            <span class="pdf-thumb">PDF</span>
+          </div>
+          <div class="entry-body">
+            <h3>Project Compiled Paperworks</h3>
+            <p class="entry-date">Date: <span class="value">December 9, 2026</span></p>
+            <div class="entry-actions">
+              <button type="button" class="btn btn-outline view-btn">View</button>
+              <a class="btn btn-outline download-btn" href="pdf/RESTAURANT-MANAGEMENT-SYSTEM-compiled-paperworks.pdf" download>Download</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="group-title">Repository</h3>
+      <div class="repo-link">
+        <div class="repo-info">
+          <p class="repo-name">Final Project Repository</p>
+          <a class="repo-url" href="https://github.com/your-username/your-repository" target="_blank" rel="noopener noreferrer">Github Repository</a>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/your-username/your-repository" target="_blank" rel="noopener noreferrer">Open Repository</a>
+      </div>
+    </section>
+
   </main>
 
   <!-- Image viewer -->
   <div class="lightbox" id="lightbox" aria-hidden="true">
     <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
     <img src="" alt="">
+  </div>
+
+
+  <!-- PDF viewer -->
+  <div class="pdf-modal" id="pdf-modal" aria-hidden="true">
+    <div class="pdf-dialog" role="dialog" aria-modal="true" aria-labelledby="pdf-title">
+      <div class="pdf-bar">
+        <h3 id="pdf-title">Document</h3>
+        <div class="pdf-bar-actions">
+          <a class="btn btn-primary" id="pdf-download" href="#" download>Download</a>
+          <button type="button" class="btn btn-outline" id="pdf-close">Close</button>
+        </div>
+      </div>
+      <iframe id="pdf-frame" title="PDF preview" src="about:blank"></iframe>
+      <p class="pdf-note">If the PDF doesn't show on your device, use the Download button.</p>
+    </div>
   </div>
 
   <footer class="site-footer">
@@ -286,10 +373,56 @@
       document.body.style.overflow = '';
     };
 
-    document.querySelectorAll('.view-btn').forEach(btn => {
-      const img = btn.closest('.entry-card').querySelector('.entry-image img');
-      if (!img) { btn.disabled = true; return; }
+    // PDF viewer
+    const pdfModal = document.getElementById('pdf-modal');
+    const pdfFrame = document.getElementById('pdf-frame');
+    const pdfTitle = document.getElementById('pdf-title');
+    const pdfDownload = document.getElementById('pdf-download');
+
+    const openPdf = (src, title) => {
+      pdfFrame.src = src;
+      pdfTitle.textContent = title;
+      pdfDownload.href = src;
+      pdfModal.classList.add('open');
+      pdfModal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    };
+    const closePdf = () => {
+      pdfModal.classList.remove('open');
+      pdfModal.setAttribute('aria-hidden', 'true');
+      pdfFrame.src = 'about:blank';
+      document.body.style.overflow = '';
+    };
+    document.getElementById('pdf-close').addEventListener('click', closePdf);
+    pdfModal.addEventListener('click', (e) => { if (e.target === pdfModal) closePdf(); });
+
+    // Flip cards (front / back picture)
+    document.querySelectorAll('.flip-btn').forEach(btn => {
+      const card = btn.closest('.entry-card');
+      const dl = card.querySelector('.download-btn');
+      const front = card.querySelector('.flip-front');
+      const back = card.querySelector('.flip-back');
       btn.addEventListener('click', () => {
+        const flipped = card.classList.toggle('flipped');
+        if (dl) dl.href = (flipped ? back : front).getAttribute('src');
+      });
+    });
+
+    document.querySelectorAll('.view-btn').forEach(btn => {
+      const card = btn.closest('.entry-card');
+      const pdf = card.dataset.pdf;
+      const frontImg = card.querySelector('.entry-image img');
+
+      if (pdf) {
+        btn.addEventListener('click', () => openPdf(pdf, card.dataset.title || 'Document'));
+        return;
+      }
+      if (!frontImg) { btn.disabled = true; return; }
+      btn.addEventListener('click', () => {
+        // Show whichever side of a flip card is currently facing the viewer
+        const img = card.classList.contains('flipped')
+          ? card.querySelector('.flip-back')
+          : frontImg;
         lightboxImg.src = img.src;
         lightboxImg.alt = img.alt;
         lightbox.classList.add('open');
@@ -302,7 +435,7 @@
       if (e.target !== lightboxImg) closeLightbox();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'Escape') { closeLightbox(); closePdf(); }
     });
   </script>
 
